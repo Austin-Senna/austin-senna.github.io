@@ -105,7 +105,7 @@ cv:
 
     Skills:
       - label: Languages
-        details: Python, SQL, JavaScript, Java, C, Rust
+        details: Python, Go, C, C++, SQL, JavaScript, Java
 
       - label: Libraries and Frameworks
         details: Pandas, NumPy, PyTorch, Scikit-learn, Puppeteer, Selenium, BeautifulSoup, React, Next.js, Node.js

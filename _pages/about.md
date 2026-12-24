@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm an undergraduate at Columbia University studying computer science. Most of my work is on agentic systems and retrieval, right now through agent-based retrieval and question-answering research at the [Columbia Data, Agents, and Processes Lab (DAPLab)](https://daplab.cs.columbia.edu/). I'm also interested in machine learning, data infrastructure, and software observability.
+I'm an undergraduate at Columbia University studying computer science. These days I'm most drawn to distributed systems and operating systems, and to the infrastructure that keeps large systems fast, correct, and observable. I got here through research on agentic systems and retrieval, where I built evaluation infrastructure for question-answering agents over massive data lakes at the [Columbia Data, Agents, and Processes Lab (DAPLab)](https://daplab.cs.columbia.edu/).
 
 <h2>
   <a href="{{ '/cv/' | relative_url }}" style="color: inherit">experience</a>

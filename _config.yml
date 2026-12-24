@@ -9,9 +9,9 @@ last_name: Wijaya
 contact_note: >
   Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Computer science student and research assistant building agentic systems, ML pipelines, and data infrastructure.
+  Computer science student at Columbia interested in distributed systems, operating systems, and infrastructure, with research in agentic systems and retrieval.
 footer_text:
-keywords: austin senna wijaya, computer science, machine learning, data engineering, graph rag, portfolio # add your own keywords or leave empty
+keywords: austin senna wijaya, computer science, distributed systems, operating systems, infrastructure, agentic systems, machine learning, portfolio # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: githubprof.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
