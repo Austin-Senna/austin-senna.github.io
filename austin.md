@@ -15,14 +15,14 @@ This file summarizes the personalized content currently present in this repo and
 
 ## Headline
 
-Austin is a Columbia University computer science student focused on agentic systems, machine learning, retrieval systems, data infrastructure and pipelines, and software observability. He does agent-based retrieval and question-answering research at Columbia DAPLab.
+Austin is a Columbia University computer science student. As of December 2026 his main interest is distributed systems and operating systems, along with infrastructure and software observability. His background is in agentic systems and retrieval research (agent-based retrieval and question-answering at Columbia DAPLab), which the site now frames as where he came from rather than where he is headed.
 
 Site/config wording emphasizes:
 
-- agentic systems, retrieval systems, and data infrastructure/pipelines
+- distributed systems, operating systems, and infrastructure first
 - software observability
-- agent-based retrieval and QA research at DAPLab
-- academic/research-facing AI systems
+- agent-based retrieval and QA research at DAPLab as background
+- roughly equal weight overall, with a lean toward systems
 
 ## Education
 
@@ -134,7 +134,7 @@ Multimodal ELT pipeline for unstructured business communication data.
 
 ## Skills
 
-- Languages: Python, SQL, JavaScript, Java, C, Rust
+- Languages: Python, Go, C, C++, SQL, JavaScript, Java (Austin does not use Rust; do not list it)
 - Libraries/frameworks: Pandas, NumPy, PyTorch, scikit-learn, Puppeteer, Selenium, BeautifulSoup, React, Next.js, Node.js
 - Cloud/data systems: Google Cloud, BigQuery, Looker Studio, AWS, EC2, S3, Bedrock, Supabase, PostgreSQL, MongoDB
 - Tools: GitHub, Docker, Claude Code, n8n, Copilot, Arduino, Notion
